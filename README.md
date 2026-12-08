@@ -2,7 +2,7 @@
 
 Windows와 macOS에서 사용하는 화면 캡처 및 주석 편집 앱입니다. C#/.NET 10을 기반으로 Windows 버전은 WPF, macOS 시험 버전은 Avalonia로 구현했습니다.
 
-최신 공개 버전은 **[v1.3.2](https://github.com/logsim5295/SnapBerry-releases/releases/tag/v1.3.2)**입니다. 이 README는 v1.3.2 기준이며, Windows와 macOS 배포 파일을 GitHub Releases에서 로그인 없이 다운로드할 수 있습니다.
+최신 공개 버전은 **[v1.3.3](https://github.com/logsim5295/SnapBerry-releases/releases/tag/v1.3.3)**입니다. 이 README는 v1.3.3 기준이며, Windows와 macOS 배포 파일을 GitHub Releases에서 로그인 없이 다운로드할 수 있습니다.
 
 현재 버전은 PC 현지 날짜 기준 **2027년 6월 30일까지** 사용할 수 있습니다. **2027년 7월 1일 0시부터** 새로 실행하면 만료 안내만 표시하고 종료합니다(트레이 자동 시작 포함). 만료 안내의 [최신 릴리스](https://github.com/logsim5295/SnapBerry-releases/releases/latest)에서 업데이트해 주세요. 문의: logsim1234@gmail.com. 이미 실행 중인 프로그램을 강제로 종료하지는 않습니다.
 
@@ -10,7 +10,7 @@ Windows와 macOS에서 사용하는 화면 캡처 및 주석 편집 앱입니다
 
 | 운영체제 | 다운로드 | 설치 방법 |
 | --- | --- | --- |
-| Windows x64 | [v1.3.2 ZIP](https://github.com/logsim5295/SnapBerry-releases/releases/download/v1.3.2/SnapBerry-v1.3.2-win-x64.zip) · [단일 EXE](https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry.exe) | ZIP을 풀고 `SnapBerry.exe` 실행. EXE만 다운로드해도 됩니다. |
+| Windows x64 | [v1.3.3 ZIP](https://github.com/logsim5295/SnapBerry-releases/releases/download/v1.3.3/SnapBerry-v1.3.3-win-x64.zip) · [단일 EXE](https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry.exe) | ZIP을 풀고 `SnapBerry.exe` 실행. EXE만 다운로드해도 됩니다. |
 | macOS 14 이상 · Apple Silicon | [arm64 DMG](https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry-macos-arm64.dmg) | DMG를 열고 SnapBerry를 응용 프로그램 폴더로 이동 |
 | macOS 14 이상 · Intel | [x64 DMG](https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry-macos-x64.dmg) | DMG를 열고 SnapBerry를 응용 프로그램 폴더로 이동 |
 
@@ -18,13 +18,15 @@ Windows와 macOS에서 사용하는 화면 캡처 및 주석 편집 앱입니다
 
 [전체 릴리스 및 변경 내역](https://github.com/logsim5295/SnapBerry-releases/releases/latest) · [SHA-256 체크섬](https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SHA256SUMS.txt)
 
-## v1.3.2 주요 변경 사항
+## v1.3.3 주요 변경 사항
 
-- **텍스트 선택 흔들림 수정 (Windows):** 삽입한 텍스트를 클릭해 선택할 때 글자가 움찔거리던 현상을 수정했습니다. 한글·영문과 여러 줄 텍스트에 적용되며, 확대·축소 상태에서도 단순 선택 시 기존 표시를 유지합니다.
-- **선택 표시 안정화 (Windows):** 실제 이동이나 크기 변경이 있을 때만 드래그 미리보기로 전환합니다. 내용 편집과 이동·크기 조절 동작은 유지됩니다.
-- **macOS:** 이번 버전의 기능 변경은 없으며, Apple Silicon·Intel용 패키지를 제공합니다.
+이번 버전은 검증 테스트를 보완한 유지보수 릴리스입니다. Windows와 macOS의 사용자 기능은 v1.3.2와 동일하며, Windows의 텍스트 선택 흔들림 수정도 유지됩니다.
 
-자세한 변경 사항과 설치 안내는 [v1.3.2 릴리스 노트](https://github.com/logsim5295/SnapBerry-releases/releases/tag/v1.3.2)를 참고하세요.
+- **글자 크기 검증 보완 (Windows):** 최대 글자 크기를 저장하는 경우와 캔버스 면적 제한을 초과해 거부되는 경우를 구분하고, 거부 후 문서와 실행 취소 이력이 보존되는지 확인합니다.
+- **썸네일 검증 안정화 (Windows):** 비동기 썸네일 생성이 끝난 뒤 이미지 갱신과 캐시 재사용을 검사하도록 테스트를 수정했습니다.
+- **macOS:** 기능 변경 없이 Apple Silicon·Intel용 동일 버전 패키지를 제공합니다.
+
+자세한 변경 사항과 설치 안내는 [v1.3.3 릴리스 노트](https://github.com/logsim5295/SnapBerry-releases/releases/tag/v1.3.3)를 참고하세요.
 
 ## 기능 소개 영상
 
