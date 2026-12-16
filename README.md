@@ -31,11 +31,11 @@ Windows와 macOS에서 도형을 꾸미고 겹쳐 그리는 기능을 개선했�
 
 ## 기능 소개 영상
 
-아래 영상은 v1.2.0의 주요 편집 기능을 소개합니다. 최신 버전의 개선 사항은 위 변경 사항을 참고하세요.
+아래 영상은 주요 캡처·편집 기능과 v1.3.5의 도형 기능을 소개합니다. 앞부분은 v1.2의 기존 기능 시연이며, 최신 기능은 Windows 화면 캡처를 활용해 연출했습니다. 일부 기능과 화면은 플랫폼별로 다릅니다.
 
-[![SnapBerry 1.2.0의 곡선 화살표·말풍선·마우스 스티커, 자동 여백 확장, 패널 도킹, 색상 기억과 GIF 편집을 소개하는 영상](docs/media/snapberry-promo.gif)](docs/media/snapberry-promo.mp4?raw=true)
+[![SnapBerry 1.3.5의 캡처 도구, 원형과 도형 채우기, 투명도 및 겹치기를 소개하는 영상](docs/media/snapberry-promo.gif)](docs/media/snapberry-promo.mp4?raw=true)
 
-[소리와 함께 보는 36초 홍보 영상 — v1.2.0 주요 기능 (MP4)](docs/media/snapberry-promo.mp4?raw=true)
+[음악과 함께 보는 48초 소개 영상 — v1.3.5 주요 기능 (MP4)](docs/media/snapberry-promo.mp4?raw=true)
 
 macOS용 Avalonia 시험 버전도 별도 프로젝트로 추가했습니다. 영역·창·전체 화면 캡처, 주석 편집·이력·PNG/GIF 저장과 Command+C/V 클립보드, 한국어 스티커, 설정 가능한 전역 캡처 단축키와 메뉴 막대 상주를 제공합니다. 설치·지원 기능은 [macOS 안내](docs/macos.md)를 참고하세요.
 
