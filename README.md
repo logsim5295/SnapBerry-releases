@@ -33,9 +33,9 @@ Windows와 macOS에서 도형을 꾸미고 겹쳐 그리는 기능을 개선했�
 
 아래 영상은 SnapBerry를 처음 사용하는 분들을 위해 화면 캡처, 주석 편집, 이력과 이미지 저장의 기본 흐름을 소개합니다. 실제 Windows UI와 예시 그래픽을 함께 사용했으며, 일부 기능과 화면은 플랫폼별로 다릅니다.
 
-[![SnapBerry의 화면 캡처, 주석 편집, 이력과 이미지 저장을 소개하는 영상](docs/media/snapberry-promo.gif)](docs/media/snapberry-promo.mp4?raw=true)
+https://github.com/user-attachments/assets/08c12cc9-be4a-4b7c-8a63-609add611fb9
 
-[음악과 함께 보는 38초 제품 소개 영상 — 캡처부터 저장까지 (MP4)](docs/media/snapberry-promo.mp4?raw=true)
+[제품 소개 영상 MP4 다운로드](https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4)
 
 macOS용 Avalonia 시험 버전도 별도 프로젝트로 추가했습니다. 영역·창·전체 화면 캡처, 주석 편집·이력·PNG/GIF 저장과 Command+C/V 클립보드, 한국어 스티커, 설정 가능한 전역 캡처 단축키와 메뉴 막대 상주를 제공합니다. 설치·지원 기능은 [macOS 안내](docs/macos.md)를 참고하세요.
 
