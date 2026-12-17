@@ -33,7 +33,7 @@ Windows와 macOS에서 도형을 꾸미고 겹쳐 그리는 기능을 개선했�
 
 아래 영상은 SnapBerry를 처음 사용하는 분들을 위해 화면 캡처, 주석 편집, 이력과 이미지 저장의 기본 흐름을 소개합니다. 실제 Windows UI와 예시 그래픽을 함께 사용했으며, 일부 기능과 화면은 플랫폼별로 다릅니다.
 
-https://github.com/user-attachments/assets/08c12cc9-be4a-4b7c-8a63-609add611fb9
+[![스냅베리 화면 캡처와 주석 편집, 이력 및 이미지 저장 소개](docs/media/snapberry-promo.gif)](https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4)
 
 [제품 소개 영상 MP4 다운로드](https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4)
 
