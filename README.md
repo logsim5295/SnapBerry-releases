@@ -1,33 +1,50 @@
-# SnapBerry
+<h1 align="center">SnapBerry</h1>
 
-Windows와 macOS에서 사용하는 화면 캡처 및 주석 편집 앱입니다. C#/.NET 10을 기반으로 Windows 버전은 WPF, macOS 시험 버전은 Avalonia로 구현했습니다.
+<p align="center">
+  <a href="https://github.com/logsim5295/SnapBerry-releases/releases/latest"><img alt="최신 정식 버전" src="https://img.shields.io/github/v/release/logsim5295/SnapBerry-releases?logo=github&amp;color=A34185"></a>
+  <a href="https://github.com/logsim5295/SnapBerry-releases/releases"><img alt="모든 릴리스 첨부 파일의 누적 다운로드 수" title="설치 파일, 문서, 체크섬을 포함한 전체 다운로드 수" src="https://img.shields.io/github/downloads/logsim5295/SnapBerry-releases/total?color=218754"></a>
+  <a href="LICENSE.txt"><img alt="무료 사용 및 배포 조건" src="https://img.shields.io/badge/license-Freeware-1769AA"></a>
+  <a href="#플랫폼별-기능"><img alt="Windows와 macOS 기능 비교" src="https://img.shields.io/badge/platform-Windows_%7C_macOS-626978"></a>
+</p>
 
-최신 공개 버전은 **[v1.3.5](https://github.com/logsim5295/SnapBerry-releases/releases/tag/v1.3.5)**입니다. 이 README는 v1.3.5 기준이며, Windows와 macOS 배포 파일을 GitHub Releases에서 로그인 없이 다운로드할 수 있습니다.
+<p align="center">
+  <strong>화면을 캡처하고 화살표, 말풍선, 모자이크로 필요한 부분을 표시하세요.</strong><br>
+  캡처 이력에서 이미지를 다시 열어 주석을 수정할 수 있습니다.
+</p>
 
-현재 버전은 PC 현지 날짜 기준 **2027년 6월 30일까지** 사용할 수 있습니다. **2027년 7월 1일 0시부터** 새로 실행하면 만료 안내만 표시하고 종료합니다(트레이 자동 시작 포함). 만료 안내의 [최신 릴리스](https://github.com/logsim5295/SnapBerry-releases/releases/latest)에서 업데이트해 주세요. 문의: logsim1234@gmail.com. 이미 실행 중인 프로그램을 강제로 종료하지는 않습니다.
+<p align="center">
+  <a href="https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry.exe"><img alt="Windows x64 EXE 다운로드" src="https://img.shields.io/badge/Download_Windows-x64_EXE-1769AA?style=for-the-badge&amp;labelColor=263452"></a>
+  <a href="https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry-macos-arm64.dmg"><img alt="macOS Apple Silicon DMG 다운로드" src="https://img.shields.io/badge/Download_macOS-Apple_Silicon-A34185?style=for-the-badge&amp;labelColor=263452&amp;logo=apple&amp;logoColor=white"></a>
+  <a href="https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry-macos-x64.dmg"><img alt="macOS Intel DMG 다운로드" src="https://img.shields.io/badge/Download_macOS-Intel-A34185?style=for-the-badge&amp;labelColor=263452&amp;logo=apple&amp;logoColor=white"></a>
+</p>
+
+<p align="center">
+  Windows x64 · macOS 14 이상(시험 버전) · GitHub 로그인 없이 무료 다운로드
+</p>
 
 ## 다운로드
 
+이 안내는 **[v1.3.6](https://github.com/logsim5295/SnapBerry-releases/releases/tag/v1.3.6)** 기준입니다. 상단 버튼은 최신 정식 버전을 다운로드합니다.
+
+> **사용 기한** · v1.3.6은 PC 현지 날짜 기준 **2027년 6월 30일까지** 사용할 수 있습니다. 2027년 7월 1일 0시부터는 트레이 자동 시작을 포함해 새로 실행하면 만료 안내만 표시하고 종료합니다. 이미 실행 중인 프로그램은 계속 사용할 수 있습니다. 만료 안내의 [최신 릴리스](https://github.com/logsim5295/SnapBerry-releases/releases/latest)에서 업데이트해 주세요. 문의: logsim1234@gmail.com.
+
 | 운영체제 | 다운로드 | 설치 방법 |
 | --- | --- | --- |
-| Windows x64 | [v1.3.5 ZIP](https://github.com/logsim5295/SnapBerry-releases/releases/download/v1.3.5/SnapBerry-v1.3.5-win-x64.zip) · [단일 EXE](https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry.exe) | ZIP을 풀고 `SnapBerry.exe` 실행. EXE만 다운로드해도 됩니다. |
+| Windows x64 | [v1.3.6 ZIP](https://github.com/logsim5295/SnapBerry-releases/releases/download/v1.3.6/SnapBerry-v1.3.6-win-x64.zip) · [단일 EXE](https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry.exe) | ZIP을 풀고 `SnapBerry.exe` 실행. EXE만 다운로드해도 됩니다. |
 | macOS 14 이상 · Apple Silicon | [arm64 DMG](https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry-macos-arm64.dmg) | DMG를 열고 SnapBerry를 응용 프로그램 폴더로 이동 |
 | macOS 14 이상 · Intel | [x64 DMG](https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry-macos-x64.dmg) | DMG를 열고 SnapBerry를 응용 프로그램 폴더로 이동 |
 
-별도 .NET 설치는 필요하지 않습니다. Windows 업데이트 전에는 트레이 메뉴에서 **종료**한 뒤 EXE를 교체하세요. 이력과 설정은 유지됩니다. macOS 배포본은 Developer ID 서명·Apple 공증 전 시험 버전으로, 첫 실행 시 보안 승인과 화면 기록 권한 허용이 필요할 수 있습니다.
+별도 .NET 설치는 필요하지 않습니다. Windows에서 수동으로 업데이트할 때는 트레이 메뉴에서 **종료**한 뒤 EXE를 교체하세요. 이력과 설정은 유지됩니다. macOS 배포본은 Developer ID 서명·Apple 공증 전 시험 버전으로, 첫 실행 시 보안 승인과 화면 기록 권한 허용이 필요할 수 있습니다.
 
 [전체 릴리스 및 변경 내역](https://github.com/logsim5295/SnapBerry-releases/releases/latest) · [SHA-256 체크섬](https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SHA256SUMS.txt)
 
-## v1.3.5 주요 변경 사항
+## v1.3.6 주요 변경 사항
 
-Windows와 macOS에서 도형을 꾸미고 겹쳐 그리는 기능을 개선했습니다.
+- v1.3.6 수정본은 실행 시점과 실행 중 1시간마다 최신 정식 버전을 확인합니다. Windows는 트레이 알림으로, macOS는 메뉴 막대 아이콘의 빨간 점으로 알려줍니다. 기존 v1.3.6 사용자는 이번 수정본을 수동으로 설치하세요.
+- Windows 포터블 EXE는 사용자가 동의하면 ZIP을 받아 ZIP과 내부 실행 파일을 각각 검증하고 편집 내용을 저장한 뒤 새 버전으로 다시 실행합니다.
+- macOS에서는 **DMG 다운로드**로 Apple Silicon 또는 Intel에 맞는 설치 파일을 받을 수 있습니다.
 
-- **원형 도구:** 원형 삽입과 편집을 지원합니다.
-- **도형 꾸미기:** 사각형과 원형의 채우기와 투명도를 설정하고 테두리·화살표·텍스트의 투명도를 조절할 수 있습니다.
-- **도형 선택:** 테두리를 눌러 도형을 선택하므로 내부에 다른 도형을 그릴 수 있습니다.
-- **화살표 수정:** 반투명 선과 화살촉이 겹치는 부분의 표시를 개선했습니다.
-
-자세한 변경 사항과 설치 안내는 [v1.3.5 릴리스 노트](https://github.com/logsim5295/SnapBerry-releases/releases/tag/v1.3.5)를 참고하세요.
+자세한 변경 사항과 설치 안내는 [v1.3.6 릴리스 노트](https://github.com/logsim5295/SnapBerry-releases/releases/tag/v1.3.6)를 참고하세요.
 
 ## 기능 소개 영상
 
@@ -37,9 +54,7 @@ Windows와 macOS에서 도형을 꾸미고 겹쳐 그리는 기능을 개선했�
 
 [제품 소개 영상 MP4 다운로드](https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4)
 
-macOS용 Avalonia 시험 버전도 별도 프로젝트로 추가했습니다. 영역·창·전체 화면 캡처, 주석 편집·이력·PNG/GIF 저장과 Command+C/V 클립보드, 한국어 스티커, 설정 가능한 전역 캡처 단축키와 메뉴 막대 상주를 제공합니다. 설치·지원 기능은 [macOS 안내](docs/macos.md)를 참고하세요.
-
-위 Release 다운로드는 GitHub 로그인 없이 이용할 수 있습니다. 맥 설치는 CPU별 DMG를 열어 SnapBerry를 응용 프로그램 폴더로 옮긴 뒤 실행합니다. 터미널이나 별도 .NET 설치는 필요하지 않습니다. 현재 Developer ID 서명·공증 전 시험 버전이므로 첫 실행 시 보안 승인이 필요할 수 있습니다. [설치 안내](docs/macos.md#터미널-없이-설치하기)를 참고하세요.
+macOS 시험 버전은 메뉴 막대에 상주하며, 전역 캡처 단축키를 설정할 수 있습니다. 설치와 최초 실행에 필요한 권한은 [macOS 설치 안내](docs/macos.md#터미널-없이-설치하기)를 참고하세요.
 
 
 ## 플랫폼별 기능
@@ -80,7 +95,11 @@ Windows x64용 포터블 앱입니다. 설치 프로그램, 별도 .NET 설치 �
 
 ## Windows 업데이트
 
-자동 업데이트 기능은 없으며 새 배포본으로 직접 교체합니다.
+SnapBerry는 시작할 때 GitHub Releases의 최신 정식 버전을 확인합니다. 주기적 확인을 지원하는 빌드는 트레이에 머무는 동안에도 1시간마다 확인합니다. 새 버전을 발견하면 Windows는 트레이 알림을 띄우고, macOS는 메뉴 막대 아이콘에 빨간 점을 표시합니다. 실행 중 자동 알림은 버전마다 한 번만 표시합니다. 트레이 메뉴에서 언제든 **업데이트 확인**을 선택할 수 있습니다.
+
+Windows 포터블 앱의 ZIP 업데이트는 사용자가 동의하면 GitHub Releases에서 ZIP을 받아 SHA-256을 확인합니다. 그 안의 `SnapBerry.exe`도 같은 릴리스에 별도로 게시된 EXE의 크기 및 SHA-256과 대조합니다. 두 검증이 끝나면 편집 내용을 저장하고 앱을 종료한 뒤 기존 경로의 EXE를 교체하고 다시 실행합니다. macOS에서는 **DMG 다운로드**를 선택하고 SnapBerry를 종료한 뒤 응용 프로그램 폴더의 앱을 교체하세요.
+
+이전 Windows 버전에서 수동으로 업데이트하려면 다음 순서를 따르세요.
 
 1. [최신 릴리스](https://github.com/logsim5295/SnapBerry-releases/releases/latest)에서 새 ZIP을 다운로드하고 별도 폴더에 압축 해제합니다.
 2. 실행 중인 SnapBerry의 트레이 메뉴에서 **종료**를 선택합니다. 창의 닫기 버튼은 트레이에 남기므로 EXE 교체 전에 완전히 종료해야 합니다.
