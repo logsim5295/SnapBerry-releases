@@ -17,14 +17,10 @@
   <a href="https://github.com/logsim5295/SnapBerry-releases/releases/latest/download/SnapBerry-macos-x64.dmg"><img alt="macOS Intel DMG 다운로드" src="https://img.shields.io/badge/Download_macOS-Intel-A34185?style=for-the-badge&amp;labelColor=263452&amp;logo=apple&amp;logoColor=white"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4">
-    <img src="docs/media/snapberry-promo.gif" width="720" alt="SnapBerry 소개 영상 — 화면 캡처, 주석 편집, 이력 확인과 이미지 저장">
-  </a>
-</p>
+https://github.com/user-attachments/assets/19083237-4273-4eae-a094-3181014778b9
 
 <p align="center">
-  <a href="https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4">원본 영상(MP4)</a> ·
+  <a href="https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4">MP4 다운로드</a> ·
   <a href="docs/guide.md">사용 설명서</a> ·
   <a href="https://github.com/logsim5295/SnapBerry-releases/releases/latest">릴리스 노트</a>
 </p>

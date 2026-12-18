@@ -6,7 +6,7 @@
 
 아래 영상은 SnapBerry를 처음 사용하는 분들을 위해 화면 캡처, 주석 편집, 이력과 이미지 저장의 기본 흐름을 소개합니다. 실제 Windows UI와 예시 그래픽을 함께 사용했으며, 일부 기능과 화면은 플랫폼별로 다릅니다.
 
-[![스냅베리 화면 캡처와 주석 편집, 이력 및 이미지 저장 소개](media/snapberry-promo.gif)](https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4)
+https://github.com/user-attachments/assets/19083237-4273-4eae-a094-3181014778b9
 
 [제품 소개 영상 MP4 다운로드](https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4)
 
