@@ -18,7 +18,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4">소개 영상</a> ·
+  <a href="https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4">
+    <img src="docs/media/snapberry-promo.gif" width="720" alt="SnapBerry 소개 영상 — 화면 캡처, 주석 편집, 이력 확인과 이미지 저장">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/logsim5295/SnapBerry-releases/raw/refs/heads/main/docs/media/snapberry-promo.mp4">원본 영상(MP4)</a> ·
   <a href="docs/guide.md">사용 설명서</a> ·
   <a href="https://github.com/logsim5295/SnapBerry-releases/releases/latest">릴리스 노트</a>
 </p>
